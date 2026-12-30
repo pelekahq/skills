@@ -9,9 +9,9 @@ Wrong advice here costs the sender their reputation. State Peleka's actual rules
 
 ## Start with the data
 
-1. `Peleka:peleka_get_send_readiness`: each domain's status, warmup step, today's limit and what's left, and `last7Days` bounce, hard-bounce and complaint rates.
-2. For one broadcast: `Peleka:peleka_get_broadcast_stats` and `Peleka:peleka_get_broadcast` (status, `failureReason`, `autoPauseReason`).
-3. For the account trend: `Peleka:peleka_get_analytics_overview`.
+1. `peleka_get_send_readiness`: each domain's status, warmup step, today's limit and what's left, and `last7Days` bounce, hard-bounce and complaint rates.
+2. For one broadcast: `peleka_get_broadcast_stats` and `peleka_get_broadcast` (status, `failureReason`, `autoPauseReason`).
+3. For the account trend: `peleka_get_analytics_overview`.
 
 Then match the situation in [reference.md](reference.md) and answer with: what happened, why, what to do now, what to do to prevent it.
 

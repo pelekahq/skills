@@ -29,7 +29,7 @@ MCP_SERVICE = Path(os.environ.get("PELEKA_MCP_SERVICE", ROOT.parent / "backend/s
 
 
 def skill_dirs():
-    return sorted(p for p in ROOT.iterdir() if (p / "SKILL.md").is_file())
+    return sorted(p for p in (ROOT / "skills").iterdir() if (p / "SKILL.md").is_file())
 
 
 def frontmatter(text):

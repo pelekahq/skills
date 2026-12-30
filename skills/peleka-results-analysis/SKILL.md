@@ -11,12 +11,12 @@ Small lists produce dramatic-looking percentages from tiny numbers. The job is t
 
 | Question | Tool |
 |---|---|
-| Overall trend for a period | `Peleka:peleka_get_analytics_overview` |
-| One broadcast in detail | `Peleka:peleka_get_broadcast_stats` |
-| Compare many broadcasts | `Peleka:peleka_list_broadcasts` (counts and `openRatePct` per broadcast) |
-| Automations | `Peleka:peleka_list_automations`, then `Peleka:peleka_get_automation` |
-| Forms | `Peleka:peleka_get_form_analytics` |
-| Sending health | `Peleka:peleka_get_send_readiness` (`last7Days` per domain) |
+| Overall trend for a period | `peleka_get_analytics_overview` |
+| One broadcast in detail | `peleka_get_broadcast_stats` |
+| Compare many broadcasts | `peleka_list_broadcasts` (counts and `openRatePct` per broadcast) |
+| Automations | `peleka_list_automations`, then `peleka_get_automation` |
+| Forms | `peleka_get_form_analytics` |
+| Sending health | `peleka_get_send_readiness` (`last7Days` per domain) |
 
 Broadcast numbers never include automation emails. Report automations separately.
 

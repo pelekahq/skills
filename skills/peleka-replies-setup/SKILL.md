@@ -9,7 +9,7 @@ When contacts reply to an email, the reply comes into Peleka (Replies). Answers 
 
 ## Part 1: Build Knowledge
 
-Knowledge lives in Replies → Knowledge. The connector can read it (`Peleka:peleka_get_knowledge`) but not write it, so draft entries for the owner to paste in.
+Knowledge lives in Replies → Knowledge. The connector can read it (`peleka_get_knowledge`) but not write it, so draft entries for the owner to paste in.
 
 What Knowledge holds:
 - **Questions and answers:** one question, one complete answer.
@@ -31,11 +31,11 @@ Turning on automatic answers needs at least one Knowledge entry and a confirmed 
 
 This works only when Replies → Knowledge → "Who answers replies" is set to "Your connected AI" (it needs at least one Knowledge entry and a confirmed hand-off list). Otherwise the tools can read replies but not answer: say so, and tell the owner exactly where to switch it.
 
-For each waiting reply (`Peleka:peleka_list_replies`):
-1. Read the whole thread: `Peleka:peleka_get_reply_thread`.
-2. If Knowledge clearly answers it, reply with `Peleka:peleka_answer_reply`: short, friendly, in the contact's language.
-3. Otherwise hand it off with `Peleka:peleka_hand_off_reply` and a one-line reason.
-4. If no answer is needed ("thanks!"), use `Peleka:peleka_mark_reply_done`.
+For each waiting reply (`peleka_list_replies`):
+1. Read the whole thread: `peleka_get_reply_thread`.
+2. If Knowledge clearly answers it, reply with `peleka_answer_reply`: short, friendly, in the contact's language.
+3. Otherwise hand it off with `peleka_hand_off_reply` and a one-line reason.
+4. If no answer is needed ("thanks!"), use `peleka_mark_reply_done`.
 
 Peleka checks every answer: amounts, percentages, links and codes must appear in Knowledge or store data, or the answer is refused. Never promise a refund, a person calling back, or anything Knowledge doesn't say.
 

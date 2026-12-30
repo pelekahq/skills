@@ -17,15 +17,15 @@ A working automation isn't the goal; one that sends the right email at the right
 - [ ] 5. Show it, then wait for the owner's yes to turn it on
 ```
 
-**1. Read what exists.** `Peleka:peleka_list_automations`, then `Peleka:peleka_get_automation` for each that is on. Note triggers, waits and who each one reaches. Check `Peleka:peleka_get_workspace_context` for the business type and whether a store is connected.
+**1. Read what exists.** `peleka_list_automations`, then `peleka_get_automation` for each that is on. Note triggers, waits and who each one reaches. Check `peleka_get_workspace_context` for the business type and whether a store is connected.
 
 **2. Find the gap.** Use the maps in [lifecycle-maps.md](lifecycle-maps.md). Never build a second flow on the same trigger as an active one without saying so; contacts would get both.
 
 **3. Map it in words** for the user: trigger, each wait, each email's job in one line, conditions, and how someone leaves the flow.
 
-**4. Build it** with `Peleka:peleka_build_automation`. It's created switched off. Write each email with the peleka-email-writing skill if it's available.
+**4. Build it** with `peleka_build_automation`. It's created switched off. Write each email with the peleka-email-writing skill if it's available.
 
-**5. Turning on** needs `Peleka:peleka_preview_automation_activation` (shows who it would reach and returns a token), the user's clear yes, then `Peleka:peleka_activate_automation` with that token.
+**5. Turning on** needs `peleka_preview_automation_activation` (shows who it would reach and returns a token), the user's clear yes, then `peleka_activate_automation` with that token.
 
 ## Building blocks
 
