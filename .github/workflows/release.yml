@@ -1,0 +1,19 @@
+# Push a tag like v1.0.0 and this builds the zips and publishes the release,
+# so the release is made by GitHub Actions, not by a person's account.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check and build the zips
+        run: python3 scripts/check.py --zip
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
