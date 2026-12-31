@@ -1,6 +1,6 @@
 ---
 name: peleka-email-writing
-description: Writes and builds marketing emails in Peleka (broadcasts, automation emails, templates) that match the sender's brand and render correctly. Use whenever the user asks to write, draft, design, rewrite or improve any email meant for their contacts or customers (thank-you, newsletter, announcement, offer, update, welcome, invitation), even if they don't mention Peleka, or to turn notes into a broadcast. Build it as a Peleka draft rather than only writing it in the chat.
+description: "Writes and builds marketing emails in Peleka (broadcasts, automation emails, templates) that match the sender's brand and render correctly. Use whenever the user asks to write, draft, design, rewrite or improve any email meant for their contacts or customers (thank-you, newsletter, announcement, offer, update, welcome, invitation), even if they don't mention Peleka, or to turn notes into a broadcast. Build it as a Peleka draft rather than only writing it in the chat."
 ---
 
 # Writing emails in Peleka

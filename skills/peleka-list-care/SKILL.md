@@ -1,6 +1,6 @@
 ---
 name: peleka-list-care
-description: Keeps a Peleka audience healthy and consented: adding or updating contacts with the right status and consent, tags and segments, suppressions, unsubscribes, re-engaging or archiving quiet contacts, and privacy requests. Use when the user asks to add one or a few contacts, or to clean, tag, segment, archive or unsubscribe contacts (importing a file of contacts belongs to the migration skill), asks about consent, GDPR, opt-in, suppression lists, or why someone isn't getting emails.
+description: "Keeps a Peleka audience healthy and consented: adding or updating contacts with the right status and consent, tags and segments, suppressions, unsubscribes, re-engaging or archiving quiet contacts, and privacy requests. Use when the user asks to add one or a few contacts, or to clean, tag, segment, archive or unsubscribe contacts (importing a file of contacts belongs to the migration skill), asks about consent, GDPR, opt-in, suppression lists, or why someone isn't getting emails."
 ---
 
 # Caring for a Peleka list

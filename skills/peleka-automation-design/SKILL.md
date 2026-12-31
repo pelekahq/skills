@@ -1,6 +1,6 @@
 ---
 name: peleka-automation-design
-description: Designs and builds Peleka automations that fit the business: welcome series, abandoned cart, post-purchase, payment reminders, win-back, birthdays, renewals, event and donor follow-ups. Checks for overlap with existing automations before building. Use when the user asks to set up, plan, map, fix or improve an automation, flow, sequence, drip or lifecycle emails in Peleka.
+description: "Designs and builds Peleka automations that fit the business: welcome series, abandoned cart, post-purchase, payment reminders, win-back, birthdays, renewals, event and donor follow-ups. Checks for overlap with existing automations before building. Use when the user asks to set up, plan, map, fix or improve an automation, flow, sequence, drip or lifecycle emails in Peleka."
 ---
 
 # Designing Peleka automations

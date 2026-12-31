@@ -39,7 +39,13 @@ def frontmatter(text):
     fields = {}
     for line in m.group(1).splitlines():
         key, _, value = line.partition(":")
-        fields[key.strip()] = value.strip()
+        value = value.strip()
+        if len(value) > 1 and value[0] == value[-1] == '"':
+            value = value[1:-1].replace('\\"', '"')
+        elif ": " in value or " #" in value or value[:1] in "\"'{[&*!|>%@`":
+            # Strict YAML parsers (the skills installer, other AI tools) reject this unquoted
+            value = None
+        fields[key.strip()] = value
     return fields, m.group(2)
 
 
@@ -55,6 +61,9 @@ def check(skill, tools):
     fields, body = frontmatter(text)
     if fields is None:
         return ["SKILL.md has no frontmatter between --- lines"]
+    for key, value in fields.items():
+        if value is None:
+            return [f'{key}: put the value in double quotes (it has ": " or another character strict YAML refuses)']
     name, desc = fields.get("name", ""), fields.get("description", "")
     if not re.fullmatch(r"[a-z0-9-]{1,%d}" % NAME_MAX, name):
         problems.append(f"name {name!r}: lowercase letters, numbers and hyphens, up to {NAME_MAX}")

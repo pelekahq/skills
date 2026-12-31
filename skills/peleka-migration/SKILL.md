@@ -1,6 +1,6 @@
 ---
 name: peleka-migration
-description: Plans and guides a move to Peleka from another email platform such as Mailchimp, Klaviyo, MailerLite, Kit, Brevo or Constant Contact: exporting contacts and opt-outs, importing with consent, merge tag changes, domain setup, rebuilding forms and automations, and switching over without double emails. Use when the user mentions moving, switching or migrating to Peleka, or wants to import or upload a file of contacts (CSV, spreadsheet, export) from anywhere.
+description: "Plans and guides a move to Peleka from another email platform such as Mailchimp, Klaviyo, MailerLite, Kit, Brevo or Constant Contact: exporting contacts and opt-outs, importing with consent, merge tag changes, domain setup, rebuilding forms and automations, and switching over without double emails. Use when the user mentions moving, switching or migrating to Peleka, or wants to import or upload a file of contacts (CSV, spreadsheet, export) from anywhere."
 ---
 
 # Moving to Peleka

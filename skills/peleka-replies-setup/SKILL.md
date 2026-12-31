@@ -1,6 +1,6 @@
 ---
 name: peleka-replies-setup
-description: Sets up and runs replies in Peleka: turning a website, FAQ, policies or past answers into Knowledge entries, choosing the hand-off list, and answering contacts' replies through the connector only when Knowledge covers them. Use when the user asks about replies, Knowledge, auto-replies, answering customers, the hand-off list, or letting an AI app answer replies in Peleka, and whenever a customer or contact has written back: questions, complaints, refund or money-back requests, angry messages, unsubscribe requests.
+description: "Sets up and runs replies in Peleka: turning a website, FAQ, policies or past answers into Knowledge entries, choosing the hand-off list, and answering contacts' replies through the connector only when Knowledge covers them. Use when the user asks about replies, Knowledge, auto-replies, answering customers, the hand-off list, or letting an AI app answer replies in Peleka, and whenever a customer or contact has written back: questions, complaints, refund or money-back requests, angry messages, unsubscribe requests."
 ---
 
 # Replies and Knowledge in Peleka

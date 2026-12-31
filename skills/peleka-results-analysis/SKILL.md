@@ -1,6 +1,6 @@
 ---
 name: peleka-results-analysis
-description: Reads Peleka email results honestly and turns them into decisions: broadcast reports, automation performance, A/B tests, form signups, store revenue and weekly or monthly summaries. Use when the user asks how their emails, broadcasts, automations, forms or subject lines are doing, what's working, why numbers changed, or for a report.
+description: "Reads Peleka email results honestly and turns them into decisions: broadcast reports, automation performance, A/B tests, form signups, store revenue and weekly or monthly summaries. Use when the user asks how their emails, broadcasts, automations, forms or subject lines are doing, what's working, why numbers changed, or for a report."
 ---
 
 # Reading Peleka results

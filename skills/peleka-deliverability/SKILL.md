@@ -1,6 +1,6 @@
 ---
 name: peleka-deliverability
-description: Diagnoses and fixes Peleka email delivery problems: domain setup and DNS records, warmup and daily limits, bounces, spam complaints, paused sends, emails going to spam, and "is my delivery rate good". Use when the user mentions deliverability, spam folder, bounces, complaints, warmup, sending limits, DNS, SPF, DKIM, DMARC, a paused or failed broadcast, or a domain held for review.
+description: "Diagnoses and fixes Peleka email delivery problems: domain setup and DNS records, warmup and daily limits, bounces, spam complaints, paused sends, emails going to spam, and \"is my delivery rate good\". Use when the user mentions deliverability, spam folder, bounces, complaints, warmup, sending limits, DNS, SPF, DKIM, DMARC, a paused or failed broadcast, or a domain held for review."
 ---
 
 # Peleka deliverability
