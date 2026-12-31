@@ -1,6 +1,6 @@
 ---
 name: peleka-email-writing
-description: "Writes and builds marketing emails in Peleka (broadcasts, automation emails, templates) that match the sender's brand and render correctly. Use whenever the user asks to write, draft, design, rewrite or improve any email meant for their contacts or customers (thank-you, newsletter, announcement, offer, update, welcome, invitation), even if they don't mention Peleka, or to turn notes into a broadcast. Build it as a Peleka draft rather than only writing it in the chat."
+description: "Writes and builds marketing emails in Peleka (broadcasts, automation emails, templates) that match the sender's brand and render correctly. Use whenever the user asks to write, draft, design, rewrite or improve any email meant for their contacts or customers (thank-you, newsletter, announcement, offer, product update or changelog, welcome, invitation), even if they don't mention Peleka, or to turn notes into a broadcast. Build it as a Peleka draft rather than only writing it in the chat."
 ---
 
 # Writing emails in Peleka
@@ -23,7 +23,7 @@ Copy this checklist and work through it:
 
 **1. Read first.** Call `peleka_get_workspace_context` (brand name, colors, logo, industry, footer address, recent subject lines) and `peleka_list_senders` (verified From addresses). Read 2 or 3 recent broadcasts with `peleka_get_broadcast` to learn how this sender writes: greeting, length, sign-off, how they talk about offers. If a store is connected and the email mentions products, get real names, prices and links from `peleka_search_products`. Never invent a product, price, date or discount.
 
-**2. Draft first, ask second.** A draft sends nothing, so when the request gives enough to write a good email (a thank-you, an update, a note), write it now and list your assumptions under the preview. Ask before writing only for facts you can't invent: product details, prices, dates, the link the button goes to. Don't ask about things you can read.
+**2. Draft first, ask second.** A draft sends nothing, so when the request gives enough to write a good email (a thank-you, an update, a note), write it now and list your assumptions under the preview. Ask before writing only for facts you can't invent: product details, prices, dates, the link the button goes to. Don't ask about things you can read. A missing tag or segment doesn't stop the draft either: the audience is chosen at send time, so save the draft and ask about the audience after.
 
 **3. Pick how to build it:**
 
@@ -38,6 +38,11 @@ Copy this checklist and work through it:
 Plain emails often do better for small senders than heavy designs. Choose design only when the content is visual (products, events, photos).
 
 **4. Write.** See [writing.md](writing.md) for subject lines, preview text, structure and examples.
+
+**Changelogs and product updates** follow their own rules (details and an example in [writing.md](writing.md#changelogs-and-product-updates)):
+- Only what customers will notice. Drop internal work: database or server upgrades, refactors, dependency updates. Security fixes become "Fixed a problem with…".
+- Group items under the headings **New**, **Improved** and **Fixed** (skip an empty group). Each item says what the reader can now do, in one or two sentences, with no benefit claims the notes don't make.
+- Nothing customer-facing shipped: say so and write no email.
 
 **5. Check every rule below before saving.**
 
